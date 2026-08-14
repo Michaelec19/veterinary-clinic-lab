@@ -1,16 +1,22 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("=== PET CLINIC PROFILES ===");
+        Dog dog = new Dog("Max", 3, "Carlos", false, false, "Husky");
+        Cat cat = new Cat("Grenth", 5, "Michael", false, true, true);
 
-        Cat cat = new Cat("Grenth", 5, "Michael", true, true, true);
-        cat.profile();
+        System.out.println("=== VACCINE REGISTRATION: DOG ===");
+        dog.registerVaccine("Rabies");
+        dog.registerVaccine("Parvovirus");
 
 
-        Dog dog = new Dog("Max", 3, "Carlos", true, false, "Husky");
+        System.out.println("\n=== VACCINE REGISTRATION: CAT ===");
+        cat.registerVaccine("Feline Leukemia");
+
+        System.out.println("\n=== UPDATED PROFILES ===");
         dog.profile();
 
+        System.out.println("\n-----------------------------------\n");
 
-        Bird bird = new Bird("Piolín", 1, "Laura", false, false, 50.0);
-        bird.profile();
+        cat.profile();
     }
 }

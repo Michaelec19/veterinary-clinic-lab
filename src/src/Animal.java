@@ -4,7 +4,7 @@ public class Animal {
     private String ownerName;
     private double appointmentCost;
     private boolean vaccinated;
-    private boolean insurable;
+
 
     public Animal(){
     }
@@ -14,7 +14,6 @@ public class Animal {
         this.ownerName = ownerName;
         this.appointmentCost = appointmentCost;
         this.vaccinated = vaccinated;
-        this.insurable = insurable;
     }
 
     public void profile(){
@@ -24,7 +23,6 @@ public class Animal {
         System.out.println("Owner: " + ownerName);
         System.out.println("Appointment Cost:" + appointmentCost);
         System.out.println("Vaccinated: " + (vaccinated ? "yes" : "no"));
-        System.out.println("Insurable: " + (insurable ? "yes" : "not"));
     }
 
     public void setName(String name){
@@ -42,9 +40,7 @@ public class Animal {
     public void setVaccinated(boolean vaccinated){
         this.vaccinated = vaccinated;
     }
-    public void setInsurable(boolean insurable){
-        this.insurable = insurable;
-    }
+
 
     public String getName(){
         return name;
@@ -61,9 +57,7 @@ public class Animal {
     public boolean getVaccinated(){
         return vaccinated;
     }
-    public boolean getInsurable(){
-        return insurable;
-    }
+
 
 
 }
